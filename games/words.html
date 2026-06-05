@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Угадай слово | QC Games Hub</title>
+    <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="../assets/css/styles.css" />
+    <script src="../assets/js/words.js" defer></script>
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="game-header">
+        <nav class="topbar">
+          <a class="brand" href="../index.html">
+            <span class="brand__logo" aria-hidden="true"><img src="../assets/favicon.svg" alt="" /></span>
+            <span>QC Games Hub</span>
+          </a>
+          <a class="button button--ghost" href="../index.html">На главную</a>
+        </nav>
+      </header>
+
+      <main class="game-layout words-page">
+        <section class="game-panel">
+          <div class="game-intro">
+            <p class="eyebrow">Игра 2</p>
+            <h1>Угадай слово</h1>
+            <p>Выбирайте буквы на экранной клавиатуре. Ошибки уменьшают запас попыток.</p>
+          </div>
+
+          <div class="stats-row">
+            <div class="stat-card">
+              <span>Попытки</span>
+              <strong id="word-lives">6</strong>
+            </div>
+            <div class="stat-card">
+              <span>Угадано</span>
+              <strong id="word-progress">0%</strong>
+            </div>
+          </div>
+
+          <div class="word-stage">
+            <div class="word-mascot" id="word-mascot">✨</div>
+            <div class="word-mask" id="word-mask"></div>
+            <p class="game-message" id="word-message">Выберите первую букву.</p>
+          </div>
+
+          <div class="keyboard" id="keyboard" aria-label="Клавиатура для выбора букв"></div>
+
+          <div class="actions-row">
+            <button class="button button--primary" id="word-restart" type="button">Начать заново</button>
+            <span class="hint-text">Можно нажимать буквы на клавиатуре компьютера.</span>
+          </div>
+        </section>
+      </main>
+      <footer class="site-footer">
+        <div class="site-footer__inner">
+          <a class="brand brand--footer" href="../index.html" aria-label="QC Games Hub">
+            <span class="brand__logo" aria-hidden="true"><img src="../assets/favicon.svg" alt="" /></span>
+            <span>QC Games Hub</span>
+          </a>
+          <div class="footer-links">
+            <a href="https://qwertycamedy-portfolio.vercel.app/" target="_blank" rel="noreferrer">Портфолио qwertycamedy</a>
+          </div>
+        </div>
+      </footer>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Змейка | QC Games Hub</title>
+    <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="../assets/css/styles.css" />
+    <script src="../assets/js/snake.js" defer></script>
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="game-header">
+        <nav class="topbar">
+          <a class="brand" href="../index.html">
+            <span class="brand__logo" aria-hidden="true"><img src="../assets/favicon.svg" alt="" /></span>
+            <span>QC Games Hub</span>
+          </a>
+          <a class="button button--ghost" href="../index.html">На главную</a>
+        </nav>
+      </header>
+
+      <main class="game-layout snake-page">
+        <section class="game-panel">
+          <div class="game-intro">
+            <p class="eyebrow">Игра 3</p>
+            <h1>Змейка</h1>
+            <p>Управление: стрелки или WASD. На телефоне используйте кнопки под полем.</p>
+          </div>
+
+          <div class="stats-row">
+            <div class="stat-card">
+              <span>Счет</span>
+              <strong id="snake-score">0</strong>
+            </div>
+            <div class="stat-card">
+              <span>Лучший</span>
+              <strong id="snake-best">0</strong>
+            </div>
+            <div class="stat-card">
+              <span>Статус</span>
+              <strong id="snake-status">Готово</strong>
+            </div>
+          </div>
+
+          <div class="snake-stage">
+            <canvas id="snake-canvas" width="420" height="420" aria-label="Игровое поле змейки"></canvas>
+            <div class="snake-overlay hidden" id="snake-overlay">
+              <h2 id="snake-overlay-title">Игра окончена</h2>
+              <p id="snake-overlay-text">Попробуйте еще раз.</p>
+              <button class="button button--primary" id="snake-restart-overlay" type="button">Играть заново</button>
+            </div>
+          </div>
+
+          <div class="touch-pad" aria-label="Кнопки управления змейкой">
+            <button type="button" data-dir="up">↑</button>
+            <div>
+              <button type="button" data-dir="left">←</button>
+              <button type="button" data-dir="down">↓</button>
+              <button type="button" data-dir="right">→</button>
+            </div>
+          </div>
+
+          <div class="actions-row">
+            <button class="button button--primary" id="snake-start" type="button">Старт</button>
+            <button class="button" id="snake-restart" type="button">Начать заново</button>
+          </div>
+        </section>
+      </main>
+      <footer class="site-footer">
+        <div class="site-footer__inner">
+          <a class="brand brand--footer" href="../index.html" aria-label="QC Games Hub">
+            <span class="brand__logo" aria-hidden="true"><img src="../assets/favicon.svg" alt="" /></span>
+            <span>QC Games Hub</span>
+          </a>
+          <div class="footer-links">
+            <a href="https://qwertycamedy-portfolio.vercel.app/" target="_blank" rel="noreferrer">Портфолио qwertycamedy</a>
+          </div>
+        </div>
+      </footer>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Поиск кристалла | QC Games Hub</title>
+    <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="../assets/css/styles.css" />
+    <script src="../assets/js/treasure.js" defer></script>
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="game-header">
+        <nav class="topbar">
+          <a class="brand" href="../index.html">
+            <span class="brand__logo" aria-hidden="true"><img src="../assets/favicon.svg" alt="" /></span>
+            <span>QC Games Hub</span>
+          </a>
+          <a class="button button--ghost" href="../index.html">На главную</a>
+        </nav>
+      </header>
+
+      <main class="game-layout treasure-page">
+        <section class="game-panel game-panel--wide">
+          <div class="game-intro">
+            <p class="eyebrow">Игра 1</p>
+            <h1>Поиск кристалла</h1>
+            <p>На карте спрятан кристалл. Делайте клики и используйте подсказки, чтобы найти его за 15 попыток.</p>
+          </div>
+
+          <div class="stats-row">
+            <div class="stat-card">
+              <span>Попытки</span>
+              <strong id="attempts">0 / 15</strong>
+            </div>
+            <div class="stat-card">
+              <span>Статус</span>
+              <strong id="treasure-status">Нажмите на карту</strong>
+            </div>
+          </div>
+
+          <div class="treasure-board" id="treasure-board" role="button" tabindex="0" aria-label="Карта для поиска кристалла">
+            <div class="map-grid"></div>
+            <div class="map-glow map-glow--one"></div>
+            <div class="map-glow map-glow--two"></div>
+            <div class="treasure-result hidden" id="treasure-result">
+              <span id="treasure-result-icon">💎</span>
+              <h2 id="treasure-result-title">Победа!</h2>
+              <p id="treasure-result-text">Кристалл найден.</p>
+              <button class="button button--primary" id="treasure-restart-overlay" type="button">Играть заново</button>
+            </div>
+          </div>
+
+          <div class="actions-row">
+            <button class="button button--primary" id="treasure-restart" type="button">Начать заново</button>
+            <span class="hint-text">Подсказки становятся горячее, когда вы ближе к цели.</span>
+          </div>
+        </section>
+      </main>
+      <footer class="site-footer">
+        <div class="site-footer__inner">
+          <a class="brand brand--footer" href="../index.html" aria-label="QC Games Hub">
+            <span class="brand__logo" aria-hidden="true"><img src="../assets/favicon.svg" alt="" /></span>
+            <span>QC Games Hub</span>
+          </a>
+          <div class="footer-links">
+            <a href="https://qwertycamedy-portfolio.vercel.app/" target="_blank" rel="noreferrer">Портфолио qwertycamedy</a>
+          </div>
+        </div>
+      </footer>
+    </div>
+  </body>
+</html>
